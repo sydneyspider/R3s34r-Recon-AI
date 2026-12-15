@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "r3s34r"
+version = "0.1.0"
+description = "AI-driven bug bounty recon orchestrator — chains your recon tools and triages the output with free or paid LLMs"
+requires-python = ">=3.9"
+dependencies = []
+authors = [{name = "SydneySpider"}]
+
+[project.scripts]
+r3s34r = "r3s34r.__main__:main"
+
+[tool.setuptools]
+packages = ["r3s34r"]
